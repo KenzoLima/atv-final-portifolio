@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portifólio | Projetos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="cabecalho">
+        <nav class="menu-principal" aria-label="Menu principal">
+            <a class="logo" href="index.html">Kenzo L. Yamamoto</a>
+            <ul class="lista-navegacao">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="sobre.html">Sobre mim</a></li>
+                <li><a class="link-ativo" href="projetos.html">Projetos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="conteudo-principal">
+        <section class="secao-conteudo" aria-labelledby="titulo-projetos">
+            <h1 id="titulo-projetos">Projetos</h1>
+            <p>
+                Apresento aqui alguns dos meus trabalhos mais recentes. Venho trabalhando duro
+                neles por um bom tempo; alguns estão em andamento, outros já foram finalizados
+                e ainda existe um projeto que, por enquanto, é segredo.
+            </p>
+            <p class="contador-projetos" id="contador-projetos"></p>
+        </section>
+
+        <section class="grade-projetos" aria-label="Lista de projetos">
+            <article class="cartao-projeto" data-status="Finalizado">
+                <span class="etiqueta-status">Finalizado</span>
+                <h2>Wizard's Grimoire</h2>
+                <p>
+                    Um aplicativo baseado em D&D com a ideia de funcionar 100% local e off-line após o download.
+                </p>
+                <a href="https://wizardsgrimoire.vercel.app/">Acesse o Site</a>
+                <a href="https://github.com/KenzoLima/wizards_grimoire" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+            </article>
+
+            <article class="cartao-projeto" data-status="Em andamento">
+                <span class="etiqueta-status">Em andamento</span>
+                <h2>Track Services</h2>
+                <p>
+                    Projeto de registro de operações em campo, voltado para rastreadores de veículos
+                    e organização de serviços.
+                </p>
+                <a>PROJETO PRIVADO...</a>
+            </article>
+
+            <article class="cartao-projeto" data-status="Em andamento">
+                <span class="etiqueta-status">Em andamento</span>
+                <h2>BMO</h2>
+                <p>
+                    Projeto de assistente virtual utilizando Ollama e Gemini para ouvir comandos e responder ao usuário.
+                </p>
+                <a href="https://github.com/KenzoLima/BMO-Agent" target="_blank" rel="noopener noreferrer">Ver no GitHub</a>
+            </article>
+
+            <article class="cartao-projeto" data-status="Em breve">
+                <span class="etiqueta-status">Em breve</span>
+                <h2>Projeto secreto</h2>
+                <p>
+                    Projjeto sendo desenvolvido no grupo de pesquisa do professor Gustavo Queiroz. Não podemos compartilhar ainda.
+                </p>
+                <a href="mailto:yamamotokenzo2772@gmail.com">Perguntar por Gmail</a>
+            </article>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>2026 - Portifólio Kenzo Lima Yamamoto</p>
+    </footer>
+</body>
+</html>

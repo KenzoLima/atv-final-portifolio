@@ -1,0 +1,325 @@
+:root {
+    --black: #090909ff;
+    --graphite: #403d40ff;
+    --burgundy: #7d1227ff;
+    --ruby-red: #9d192fff;
+    --mauve-shadow: #4c313dff;
+    --white: #f8f5f6;
+    --soft-gray: #ded6da;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background:
+        linear-gradient(rgba(157, 25, 47, 0.35), transparent 32%),
+        linear-gradient(135deg, black, black);
+    display: flex;
+    flex-direction: column;
+}
+
+p {
+    text-align: justify;
+}
+
+a {
+    color: inherit;
+}
+
+.cabecalho {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-color: rgba(9, 9, 9, 0.92);
+    border-bottom: 1px solid rgba(248, 245, 246, 0.15);
+    backdrop-filter: blur(10px);
+}
+
+.menu-principal {
+    width: min(1100px, 92%);
+    margin: auto;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    color: white;
+    font-size: 1.2rem;
+    font-weight: 800;
+    letter-spacing: 0;
+    text-decoration: none;
+}
+
+.lista-navegacao {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.lista-navegacao a {
+    color: grey;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.lista-navegacao a:hover,
+.lista-navegacao .link-ativo {
+    color: #7d1227ff;;
+}
+
+.lista-navegacao a:hover {
+    display: inline-block;
+    transform: translateY(-2px);
+}
+
+.conteudo-principal {
+    width: min(1100px, 92%);
+    margin: 48px auto;
+    flex: 1;
+}
+
+.secao-inicio {
+    min-height: 62vh;
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    align-items: center;
+    gap: 36px;
+}
+
+.texto-inicio {
+    animation: aparecer 0.8s ease both;
+}
+
+.texto-inicio h1,
+.secao-conteudo h1 {
+    margin-bottom: 18px;
+    color: var(--white);
+    font-size: clamp(2rem, 5vw, 4.4rem);
+    line-height: 1.05;
+}
+
+.secao-conteudo h2,
+.secao-contato h2,
+.cartao-projeto h2 {
+    margin-bottom: 14px;
+    color: white;
+    font-size: 1.5rem;
+}
+
+.grupo-botoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 24px;
+}
+
+.botao {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 12px 18px;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+}
+
+.botao:hover {
+    transform: translateY(-3px);
+}
+
+.botao {
+    color: var(--white);
+    background-color: var(--ruby-red);
+}
+
+
+.figura-perfil {
+    padding: 22px;
+    border-radius: 2px;
+    background-color: var(--ruby-red);
+    animation: flutuar 6s ease-in-out infinite;
+}
+
+.figura-perfil img {
+    display: block;
+    width: 100%;
+    border-radius: 4px;
+}
+
+.figura-perfil figcaption {
+    margin-top: 14px;
+    color: var(--soft-gray);
+    font-size: 0.92rem;
+    text-align: center;
+}
+
+.secao-conteudo,
+.secao-contato,
+.cartao-projeto {
+    margin-bottom: 25px;
+    padding: 30px;
+    border: 1px solid var(--ruby-red);
+    border-radius: 4px;
+    background-color: black;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.22);
+}
+
+.secao-sobre p + p {
+    margin-top: 14px;
+}
+
+.texto-curiosidade {
+    margin-top: 18px;
+    padding: 16px;
+    border-left: 4px solid var(--ruby-red);
+    background-color: rgba(9, 9, 9, 0.3);
+}
+
+.lista-habilidades {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+    list-style: none;
+}
+
+.lista-habilidades li {
+    padding: 12px;
+    border-left: 4px solid var(--ruby-red);
+    background-color: rgba(9, 9, 9, 0.26);
+}
+
+.lista-contatos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+}
+
+.lista-contatos a,
+.cartao-projeto a {
+    display: inline-block;
+    padding: 10px 14px;
+    color: var(--white);
+    border-radius: 8px;
+    background-color: var(--burgundy);
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.lista-contatos a:hover,
+.cartao-projeto a:hover {
+    background-color: var(--ruby-red);
+    transform: translateY(-2px);
+}
+
+.contador-projetos {
+    margin-top: 14px;
+    color: var(--soft-gray);
+    font-weight: 700;
+}
+
+.grade-projetos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.cartao-projeto {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 0;
+    transition: transform 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.cartao-projeto:hover {
+    border-color: rgba(157, 25, 47, 0.75);
+    background-color: rgba(76, 49, 61, 0.86);
+    transform: translateY(-6px);
+}
+
+.etiqueta-status {
+    width: fit-content;
+    padding: 6px 10px;
+    border-radius: 999px;
+    color: var(--white);
+    background-color: var(--ruby-red);
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+}
+
+.rodape {
+    padding: 20px;
+    color: var(--soft-gray);
+    text-align: center;
+    background-color: var(--black);
+    border-top: 1px solid rgba(248, 245, 246, 0.12);
+}
+
+.rodape p {
+    text-align: center;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes flutuar {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@media (max-width: 760px) {
+    .menu-principal,
+    .lista-navegacao {
+        flex-direction: column;
+    }
+
+    .secao-hero,
+    .grade-projetos,
+    .lista-habilidades {
+        grid-template-columns: 1fr;
+    }
+
+    .secao-hero {
+        min-height: auto;
+    }
+
+    .texto-hero h1,
+    .secao-conteudo h1 {
+        font-size: 2.35rem;
+    }
+}
